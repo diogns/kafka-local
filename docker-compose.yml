@@ -1,6 +1,8 @@
+version: '3.8'
+
 services:
   zookeeper:
-    image: bitnami/zookeeper:latest
+    image: bitnamilegacy/zookeeper:3.8
     container_name: zookeeper
     ports:
       - "2181:2181"
@@ -8,7 +10,7 @@ services:
       - ALLOW_ANONYMOUS_LOGIN=yes
 
   kafka:
-    image: bitnami/kafka:latest
+    image: bitnamilegacy/kafka:3.4
     container_name: kafka
     ports:
       - "9092:9092"
